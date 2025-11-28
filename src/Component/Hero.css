@@ -1,0 +1,14 @@
+h1 {
+    font-size: 30px;
+}
+.info {
+    font-family: sans-serif;
+    color: aliceblue;
+    margin-top: 60px;
+}
+
+p {
+    padding-left: 10px;
+    text-align: center;
+}
+

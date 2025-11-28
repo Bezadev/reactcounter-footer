@@ -1,0 +1,47 @@
+.navb {
+    min-width:100vw;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: linear-gradient(45deg, #1f2a7a,#2c3fa3);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+.navb ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navb  li {
+    list-style-type: none;
+}
+
+.navb li a {
+    text-decoration: none;
+    color: #fff;
+    cursor: pointer;
+
+}
+
+.sub{
+    border-radius: 5px;
+    border: none;
+    height: 30px;
+    width: 15%;
+    margin-right: 20px;
+    background:linear-gradient(45deg,#2c3fa3
+    , #eee);
+    cursor: pointer;
+}
+
+
+
+.navb img {
+    height: 50px;
+    width: 70px;
+    margin-left: 20px;
+}

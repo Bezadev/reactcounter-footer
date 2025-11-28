@@ -1,0 +1,21 @@
+footer {
+    min-width:100vw;
+    position: fixed;
+    margin-top: 50px;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(45deg, #1f2a7a,#2c3fa3);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+
+ul {
+    color: #fff;
+    list-style-type: circle;
+}
+ul li a {
+    text-decoration: none;
+    color: #fff;
+}
